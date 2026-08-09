@@ -1,0 +1,40 @@
+{
+    "name": "theluckystrike/link-followability",
+    "description": "Resolve whether a link on a served page is followed and whether that page is indexable: rel token lists, robots meta tags and X-Robots-Tag headers combined into one verdict, with the reason that decided it.",
+    "type": "library",
+    "keywords": ["seo", "rel", "nofollow", "robots", "x-robots-tag", "backlinks", "crawler", "meta-robots"],
+    "homepage": "https://handsofflinks.com/",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Michael Lip",
+            "homepage": "https://handsofflinks.com/"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/theluckystrike/link-followability-php/issues",
+        "source": "https://github.com/theluckystrike/link-followability-php"
+    },
+    "require": {
+        "php": ">=8.1"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5 || ^11.5 || ^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "TheLuckyStrike\\LinkFollowability\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "TheLuckyStrike\\LinkFollowability\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
